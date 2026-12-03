@@ -1,0 +1,1158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>光头影视免费电影网_高清影视在线观看平台_正版影视资源社区</title>
+<meta name="description" content="光头影视免费电影网官方网站，汇聚高清电影、剧集与原创短片，为创作者与企业搭建值得信赖的内容生态，持续运营的影视社区平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ccircle cx='32' cy='24' r='11' fill='%23e8452c'/%3E%3Crect x='16' y='38' width='32' height='6' rx='3' fill='%23f2efe9'/%3E%3Crect x='22' y='48' width='20' height='4' rx='2' fill='%23f2efe9'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#141414;
+  --ink-2:#2b2b2b;
+  --paper:#f4f1ec;
+  --paper-2:#fbf9f5;
+  --line:#d9d3c9;
+  --red:#e8452c;
+  --red-deep:#b8331f;
+  --muted:#6b6459;
+  --radius:14px;
+  --shadow:0 12px 34px rgba(20,20,20,.10);
+  --head-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+p{margin:0 0 .85em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.mini{font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+
+/* ---------- 吸顶公告 + 页头 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.announce{
+  background:var(--ink);color:var(--paper-2);
+  font-size:.82rem;letter-spacing:.02em;
+}
+.announce .wrap{display:flex;align-items:center;gap:14px;min-height:40px;padding:6px 0;flex-wrap:wrap}
+.announce .tag{
+  background:var(--red);color:#fff;font-size:.7rem;font-weight:700;
+  padding:2px 8px;border-radius:4px;letter-spacing:.1em;flex:none;
+}
+.announce .ann-txt{flex:1 1 260px;min-width:0}
+.announce .ann-link{
+  border-bottom:1px solid rgba(255,255,255,.4);
+  white-space:nowrap;font-size:.78rem;
+}
+.site-head{
+  background:rgba(244,241,236,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:18px;min-height:64px;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-txt strong{display:block;font-size:1.05rem;letter-spacing:.02em;line-height:1.2}
+.brand-txt span{font-size:.68rem;color:var(--muted);letter-spacing:.18em}
+.nav{display:flex;gap:4px;margin-left:8px;flex:1 1 auto;flex-wrap:wrap}
+.nav a{
+  font-size:.88rem;padding:7px 11px;border-radius:8px;color:var(--ink-2);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus-visible{background:#e7e2d8;color:var(--ink)}
+.head-tools{display:flex;align-items:center;gap:8px;flex:none}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 4px 4px 14px}
+.search-box input{
+  border:0;outline:0;background:transparent;width:150px;font-size:.85rem;color:var(--ink);padding:4px 0;
+}
+.search-box button{
+  border:0;background:var(--ink);color:#fff;border-radius:999px;
+  padding:5px 14px;font-size:.8rem;
+}
+.search-box button:hover{background:var(--red)}
+.btn-ghost{
+  border:1px solid var(--ink);background:transparent;color:var(--ink);
+  border-radius:999px;padding:6px 15px;font-size:.82rem;transition:.2s;
+}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:8px;
+  width:40px;height:38px;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.search-feedback{
+  display:none;background:#fff;border:1px solid var(--line);border-top:0;
+  padding:8px 12px;font-size:.8rem;color:var(--ink-2);
+}
+.search-feedback.show{display:block}
+
+/* ---------- HERO 5:5 ---------- */
+.hero{padding:52px 0 60px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0 0 auto auto;width:46vw;height:46vw;
+  background:radial-gradient(circle at 70% 30%,rgba(232,69,44,.10),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:44px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.75rem;letter-spacing:.2em;
+  color:var(--red-deep);font-weight:700;text-transform:uppercase;margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--red)}
+.hero h1{
+  font-size:clamp(2rem,4.4vw,3.15rem);letter-spacing:-.02em;line-height:1.18;margin-bottom:18px;
+}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero-lead{font-size:1rem;color:var(--ink-2);max-width:54ch;margin-bottom:16px}
+.hero-desc{font-size:.9rem;color:var(--muted);max-width:56ch;margin-bottom:22px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:999px;padding:11px 24px;font-size:.9rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 10px 24px rgba(232,69,44,.28)}
+.btn-primary:hover{background:var(--red-deep)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:18px}
+.stat b{display:block;font-size:1.5rem;letter-spacing:-.02em;line-height:1.15}
+.stat span{font-size:.75rem;color:var(--muted);letter-spacing:.06em}
+.hero-visual{position:relative}
+.hero-figure{
+  border-radius:18px;overflow:hidden;background:#1b1b1b;box-shadow:var(--shadow);
+  border:1px solid #2a2a2a;
+}
+.hero-figure img{width:100%;aspect-ratio:16/12;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-16px;bottom:26px;background:var(--paper-2);
+  border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);
+  max-width:230px;
+}
+.hero-badge b{display:block;font-size:.85rem;margin-bottom:2px}
+.hero-badge span{font-size:.74rem;color:var(--muted)}
+
+/* ---------- 通用 section ---------- */
+section{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);letter-spacing:-.01em}
+.sec-head h2 .accent{color:var(--red)}
+.sec-head p{font-size:.86rem;color:var(--muted);margin:6px 0 0;max-width:60ch}
+.sec-more{font-size:.82rem;color:var(--red-deep);font-weight:600;border-bottom:1px solid currentColor;white-space:nowrap}
+
+/* ---------- 焦点 + 视频文字列表 ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:start}
+.focus-card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.focus-card figure{margin:0;position:relative}
+.focus-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.play-dot{
+  position:absolute;inset:auto auto 14px 14px;width:44px;height:44px;border-radius:50%;
+  background:rgba(232,69,44,.94);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:1rem;border:0;
+}
+.focus-body{padding:20px 22px 22px}
+.focus-body h3{font-size:1.2rem;margin-bottom:8px}
+.focus-body p{font-size:.88rem;color:var(--ink-2)}
+.tagline{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.tagline span{font-size:.72rem;background:#efe9df;color:var(--ink-2);border-radius:999px;padding:2px 10px}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:.76rem;color:var(--muted)}
+.meta-row .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+
+.v-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.v-item{
+  padding:16px 4px;border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start;
+}
+.v-item .idx{font-size:.8rem;font-weight:700;color:var(--red);padding-top:3px}
+.v-item h3{font-size:1rem;margin-bottom:4px}
+.v-item h3 a:hover{color:var(--red-deep)}
+.v-item p{font-size:.83rem;color:var(--muted);margin-bottom:8px}
+.v-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.74rem;color:var(--muted)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;
+  font-size:.74rem;color:var(--ink-2);transition:.18s;display:inline-flex;gap:4px;align-items:center;
+}
+.act:hover{border-color:var(--ink)}
+.act.on{background:var(--red);border-color:var(--red);color:#fff}
+
+/* ---------- 图片卡片三列 ---------- */
+.card-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.v-card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.v-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.v-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.v-card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.v-card h3{font-size:1rem}
+.v-card p{font-size:.83rem;color:var(--muted);margin:0}
+.v-card .v-actions{margin-top:auto}
+
+/* ---------- 关键词解析 ---------- */
+.analysis{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:42px;align-items:start}
+.analysis-side h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin-bottom:14px}
+.analysis-side p{font-size:.88rem;color:var(--muted)}
+.analysis-side .quote{
+  margin-top:20px;border-left:3px solid var(--red);padding-left:14px;
+  font-size:.86rem;color:var(--ink-2);
+}
+.analysis-body h3{font-size:1.08rem;margin:22px 0 8px}
+.analysis-body h3:first-child{margin-top:0}
+.analysis-body p{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:22px}
+.topic{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--paper-2);
+  padding:20px;display:flex;flex-direction:column;gap:10px;
+}
+.topic.feature{background:var(--ink);color:var(--paper-2);border-color:var(--ink)}
+.topic.feature img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:4px}
+.topic h3{font-size:1.05rem}
+.topic.feature h3{color:#fff}
+.topic p{font-size:.83rem;color:var(--muted);margin:0}
+.topic.feature p{color:#c9c4bb}
+.status{
+  font-size:.7rem;letter-spacing:.08em;border-radius:999px;padding:2px 9px;align-self:flex-start;
+  background:#efe9df;color:var(--ink-2);
+}
+.topic.feature .status{background:rgba(255,255,255,.16);color:#fff}
+.topic ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:7px}
+.topic li{font-size:.82rem;padding-left:14px;position:relative;color:var(--ink-2)}
+.topic li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--red);border-radius:50%}
+.topic.feature li{color:#ddd8d0}
+
+/* ---------- 作者矩阵 小型头像列表 ---------- */
+.author-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{
+  display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+  transition:border-color .2s;
+}
+.author:hover{border-color:var(--red)}
+.avatar{
+  width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-weight:700;font-size:1.05rem;flex:none;
+}
+.author h3{font-size:.98rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author h3 .field{font-size:.68rem;font-weight:500;color:var(--red-deep);background:#f6e4e0;border-radius:999px;padding:1px 8px}
+.author p{font-size:.82rem;color:var(--muted);margin:6px 0 8px}
+.author .nums{font-size:.74rem;color:var(--ink-2);display:flex;gap:14px}
+.author button{
+  margin-top:10px;border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.72rem;padding:3px 12px;color:var(--ink-2);
+}
+.author button:hover{border-color:var(--ink)}
+
+/* ---------- 评价 引用摘录 ---------- */
+.quote-wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.quote-card{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);
+  border-radius:10px;padding:18px 20px;
+}
+.quote-card p{font-size:.86rem;color:var(--ink-2);margin-bottom:12px}
+.quote-card .who{font-size:.76rem;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
+.rate{color:var(--red);letter-spacing:.1em;font-size:.8rem}
+
+/* ---------- 榜单 ---------- */
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.board-col{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.board-col h3{font-size:1rem;display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.board-col h3 span{font-size:.68rem;background:var(--ink);color:#fff;border-radius:4px;padding:1px 7px;font-weight:600}
+.rank{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.rank li{display:flex;align-items:baseline;gap:10px;font-size:.85rem;border-bottom:1px dashed var(--line);padding-bottom:9px}
+.rank li:last-child{border-bottom:0;padding-bottom:0}
+.rank b{color:var(--red);font-size:.8rem;flex:none;width:20px}
+.rank .num{margin-left:auto;font-size:.74rem;color:var(--muted);flex:none}
+
+/* ---------- 企业动态 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.news{border-top:2px solid var(--red);padding-top:14px}
+.news time{font-size:.74rem;color:var(--muted);letter-spacing:.04em}
+.news h3{font-size:.95rem;margin:6px 0}
+.news p{font-size:.82rem;color:var(--muted)}
+
+/* ---------- 合作墙 ---------- */
+.partners{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.partner{
+  border:1px solid var(--line);border-radius:10px;padding:16px 8px;text-align:center;
+  font-size:.8rem;color:var(--ink-2);background:var(--paper-2);font-weight:600;letter-spacing:.02em;
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:14px 18px;
+}
+details[open]{border-color:var(--red);background:#fff}
+summary{font-size:.9rem;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-weight:700;flex:none}
+details[open] summary::after{content:"−"}
+details p{font-size:.83rem;color:var(--muted);margin:10px 0 0}
+
+/* ---------- 投稿 CTA ---------- */
+.cta{
+  background:var(--ink);color:var(--paper-2);border-radius:20px;padding:44px 40px;
+  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:center;
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:10px;color:#fff}
+.cta p{font-size:.88rem;color:#c9c4bb;margin-bottom:0}
+.cta .hero-cta{margin-bottom:0}
+.cta .btn-line{border-color:#fff;color:#fff}
+.cta .btn-line:hover{background:#fff;color:var(--ink)}
+.cta-meta{font-size:.8rem;color:#a9a299;margin-top:12px}
+
+/* ---------- 页脚 ---------- */
+footer{background:#111;color:#b9b3aa;padding:46px 0 26px;font-size:.84rem}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px;margin-bottom:30px}
+footer h4{font-size:.86rem;color:#fff;margin-bottom:12px;letter-spacing:.04em}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+footer a:hover{color:#fff}
+.foot-brand p{max-width:36ch;font-size:.82rem;line-height:1.8}
+.foot-bottom{
+  border-top:1px solid #2a2a2a;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font-size:.76rem;color:#8b857c;
+}
+
+/* ---------- Toast / Modal ---------- */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:10px 22px;border-radius:999px;font-size:.84rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,17,17,.55);display:none;align-items:center;justify-content:center;
+  z-index:150;padding:20px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--paper-2);border-radius:16px;max-width:520px;width:100%;padding:26px 26px 22px;
+  box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:1.1rem;margin-bottom:8px}
+.modal p{font-size:.86rem;color:var(--muted)}
+.modal .modal-close{
+  margin-top:18px;border:0;background:var(--ink);color:#fff;border-radius:999px;padding:8px 20px;font-size:.84rem;
+}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font-family:inherit;
+  font-size:.84rem;resize:vertical;min-height:96px;margin-top:10px;background:#fff;
+}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:1rem;
+  box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;z-index:80;
+}
+#toTop.show{display:flex}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:980px){
+  .hero-grid,.focus-grid,.analysis-grid,.cta{grid-template-columns:minmax(0,1fr)}
+  .topic-grid,.card-row,.quote-wall,.board,.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-list{grid-template-columns:minmax(0,1fr)}
+  .partners{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-badge{left:auto;right:14px}
+}
+@media(max-width:760px){
+  :root{--head-h:96px}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper-2);
+    border-bottom:1px solid var(--line);flex-direction:column;padding:10px 4vw 16px;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:10px 12px}
+  .burger{display:flex}
+  .site-head{position:relative}
+  .head-inner{flex-wrap:wrap}
+  .head-tools{order:3;width:100%}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .topic-grid,.card-row,.quote-wall,.board,.news-grid,.faq{grid-template-columns:minmax(0,1fr)}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cta{padding:30px 22px}
+  .focus-grid{gap:24px}
+}
+
+/* 头像图形 */
+.av-1{background:linear-gradient(140deg,#e8452c,#8c2415)}
+.av-2{background:linear-gradient(140deg,#2b2b2b,#5b544a)}
+.av-3{background:linear-gradient(140deg,#c9832a,#7a4a12)}
+.av-4{background:linear-gradient(140deg,#3d5c4a,#1f2f26)}
+.av-5{background:linear-gradient(140deg,#4a5d7a,#232c3b)}
+.av-6{background:linear-gradient(140deg,#8c5a7a,#4a2c40)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="ann-txt">12月上线「冬日光影季」企划：新增 36 部高清修复老片、8 位创作者纪录片首映，社区投票通道今日开启。</span>
+      <a class="ann-link" href="#topics">查看企划 →</a>
+    </div>
+  </div>
+
+  <header class="site-head" id="top">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="光头影视首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#141414"/>
+          <circle cx="32" cy="23" r="10" fill="#e8452c"/>
+          <rect x="16" y="37" width="32" height="6" rx="3" fill="#f2efe9"/>
+          <rect x="22" y="47" width="20" height="4" rx="2" fill="#f2efe9"/>
+        </svg>
+        <span class="brand-txt">
+          <strong>光头影视</strong>
+          <span>GUANGTOU FILM</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#focus">焦点推荐</a>
+        <a href="#analysis">平台解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#voices">用户口碑</a>
+        <a href="#board">榜单</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜电影、剧集、创作者" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="btn-ghost" type="button" id="submitBtn">投稿</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false">
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="wrap search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+  </header>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">官方网站 · 企业级影视平台</span>
+      <h1>光头影视免费电影网<em>｜高清正版影视在线观看</em></h1>
+      <p class="hero-lead">光头影视是一个以原创与正版为核心的视频品牌平台，为观众提供高清电影、剧集与纪录短片，也为创作者搭建持续运营的内容生态。</p>
+      <p class="hero-desc">自有放映厅、创作者社区与专题企划三条主线并行，累计上线内容 2.6 万条，社区日均互动 18 万次。作为一家深耕影视垂直领域的企业，我们坚持品质优先、用户至上，用真实与温暖的作品陪伴每一次观看。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#focus">进入放映厅</a>
+        <a class="btn btn-line" href="#topics">冬日光影季</a>
+        <a class="btn btn-line" href="#authors">认识创作者</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b data-count="26000">26,000+</b><span>在线高清内容</span></div>
+        <div class="stat"><b data-count="1860">1,860</b><span>签约创作者</span></div>
+        <div class="stat"><b data-count="98">98%</b><span>用户口碑好评</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <figure class="hero-figure">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23201c1a'/%3E%3Cstop offset='1' stop-color='%233d2a22'/%3E%3C/linearGradient%3E%3ClinearGradient id='beam' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e8452c' stop-opacity='.85'/%3E%3Cstop offset='1' stop-color='%23e8452c' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23bg)'/%3E%3Cpath d='M0 600 L360 150 L520 600Z' fill='url(%23beam)' opacity='.28'/%3E%3Ccircle cx='252' cy='238' r='56' fill='%23e8452c'/%3E%3Crect x='138' y='352' width='236px' height='36' rx='18' fill='%23f2efe9'/%3E%3Crect x='182' y='414' width='148' height='22' rx='11' fill='%23f2efe9' opacity='.8'/%3E%3Cg fill='%23f2efe9' opacity='.9'%3E%3Crect x='470' y='150' width='270' height='170' rx='14' fill='%23141414'/%3E%3Crect x='470' y='150' width='270' height='170' rx='14' fill='none' stroke='%23e8452c' stroke-width='3'/%3E%3Cpath d='M580 210 L640 235 L580 260 Z' fill='%23e8452c'/%3E%3C/g%3E%3Cg stroke='%23f2efe9' stroke-opacity='.35' stroke-width='2'%3E%3Cline x1='470' y1='366' x2='740' y2='366'/%3E%3Cline x1='470' y1='392' x2='690' y2='392'/%3E%3Cline x1='470' y1='418' x2='720' y2='418'/%3E%3C/g%3E%3Ccircle cx='660' cy='510' r='42' fill='none' stroke='%23e8452c' stroke-width='4' stroke-dasharray='8 10'/%3E%3C/svg%3E" alt="光头影视放映厅主视觉：深色影厅与红色放映光斑">
+      </figure>
+      <div class="hero-badge">
+        <b>本周官方首映</b>
+        <span>《冬夜放映员》纪录短片 · 4K 修复版</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 焦点 + 视频列表 -->
+<section id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>今日焦点<span class="accent"> · 放映厅精选</span></h2>
+        <p>编辑组每日从光头影视片库中挑选 1 部焦点作品与 5 条值得打开的高清内容，覆盖剧情、纪录、生活与幕后。</p>
+      </div>
+      <a class="sec-more" href="#board">查看热度榜</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <figure>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231b2432'/%3E%3Cstop offset='1' stop-color='%233d4250'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='110' r='42' fill='%23f2efe9' opacity='.9'/%3E%3Cpath d='M0 360 L150 280 L300 330 L470 240 L620 300 L800 220 L800 450 L0 450Z' fill='%23141414'/%3E%3Crect x='90' y='300' width='120' height='90' fill='%23262b33'/%3E%3Crect x='110' y='320' width='26' height='26' fill='%23e8452c'/%3E%3Crect x='152' y='320' width='26' height='26' fill='%23e8b22c' opacity='.75'/%3E%3Crect x='110' y='360' width='26' height='26' fill='%23e8b22c' opacity='.6'/%3E%3Crect x='470' y='286' width='150' height='104' fill='%231f2429'/%3E%3Ccircle cx='545' cy='338' r='34' fill='none' stroke='%23e8452c' stroke-width='5'/%3E%3Cpath d='M532 320 L562 338 L532 356Z' fill='%23e8452c'/%3E%3C/svg%3E" alt="焦点影片《冬夜放映员》封面：夜色小镇与亮着红灯的放映室">
+          <button class="play-dot" type="button" aria-label="播放《冬夜放映员》预告">▶</button>
+        </figure>
+        <div class="focus-body">
+          <h3>《冬夜放映员》：一座小城与三十五年的胶片记忆</h3>
+          <p>跟随老放映员老周，从县城最后一家胶片影院走到数字化放映厅，记录光头影视修复团队如何用 4K 扫描让 1989 年的画面重新发光。短片收录了 12 段从未公开的放映日志。</p>
+          <div class="tagline"><span>纪录短片</span><span>4K 修复</span><span>城市记忆</span><span>官方首映</span></div>
+          <div class="meta-row">
+            <span>光头影视纪录片组</span><span class="dot"></span>
+            <span>播放 128.4 万</span><span class="dot"></span>
+            <span>点赞 3.2 万</span><span class="dot"></span>
+            <span>收藏 1.1 万</span>
+          </div>
+          <div class="v-actions" style="margin-top:12px">
+            <button class="act" type="button" data-like>♡ 点赞 <em>3.2万</em></button>
+            <button class="act" type="button" data-fav>☆ 收藏</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="v-list">
+        <article class="v-item">
+          <span class="idx">01</span>
+          <div>
+            <h3><a href="#focus">《午夜场测试》第 3 集：一卷没写名字的拷贝</a></h3>
+            <p>悬疑短剧，讲述修复师在整理地下库存时发现一部无署名胶片，片尾字幕里藏着一串坐标。</p>
+            <div class="v-actions">
+              <span>光头影视剧集中心</span><span>·</span><span>播放 96.1 万</span><span>·</span><span>赞 2.4 万</span><span>·</span><span>藏 8,300</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <span class="idx">02</span>
+          <div>
+            <h3><a href="#focus">在家搭一间 3 平米放映角：低成本投影布置指南</a></h3>
+            <p>从白墙反光率、投影距离到遮光布的选择，创作者阿岩用 680 元搭出第一块属于自己的幕布。</p>
+            <div class="v-actions">
+              <span>阿岩的客厅</span><span>·</span><span>播放 74.5 万</span><span>·</span><span>赞 1.9 万</span><span>·</span><span>藏 1.4 万</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <span class="idx">03</span>
+          <div>
+            <h3><a href="#focus">老电影的色彩怎么修？三位调色师的 40 分钟实录</a></h3>
+            <p>把褪色的琥珀色重新校准，需要同时照顾肤色与夜景噪声，这是一门在参数表之外的耐心活。</p>
+            <div class="v-actions">
+              <span>影像修复所</span><span>·</span><span>播放 51.7 万</span><span>·</span><span>赞 1.2 万</span><span>·</span><span>藏 9,100</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <span class="idx">04</span>
+          <div>
+            <h3><a href="#focus">剧组一日：从凌晨四点的布光到收工盒饭</a></h3>
+            <p>跟拍光头影视自制短片的完整工作日，呈现一个 18 人小团队如何把 3 页剧本拍成 11 分钟成片。</p>
+            <div class="v-actions">
+              <span>幕后观察</span><span>·</span><span>播放 43.9 万</span><span>·</span><span>赞 9,860</span><span>·</span><span>藏 6,400</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <span class="idx">05</span>
+          <div>
+            <h3><a href="#focus">小城影院老板的自述：我们把最后一块幕布保留了下来</a></h3>
+            <p>口述影像，配合 9 张现场照片。他说影院不是刚需，但它是这座县城夜晚唯一还亮着的地方。</p>
+            <div class="v-actions">
+              <span>光头影视访谈组</span><span>·</span><span>播放 38.2 万</span><span>·</span><span>赞 8,720</span><span>·</span><span>藏 5,600</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 关键词解析 -->
+<section class="analysis" id="analysis">
+  <div class="wrap analysis-grid">
+    <div class="analysis-side">
+      <h2>关于光头影视的<span style="color:var(--red)">平台解析</span></h2>
+      <p>作为一家持续运营的影视企业官网，我们希望把"免费观看"这件事讲清楚：免费从哪里来，内容怎么甄别，创作者如何在这里获得成长。</p>
+      <div class="quote">
+        2000 字不到讲不完一个行业，但至少可以把一个平台的选择逻辑、内容标准与社区规则说明白。
+      </div>
+    </div>
+    <div class="analysis-body">
+      <h3>为什么做光头影视免费电影网</h3>
+      <p>光头影视免费电影网并不是一个"聚合抓取"式的入口，它由企业自建的内容团队与签约创作者共同维护。平台立项时，团队做过一次长达半年的用户访谈，最集中的反馈是：观众并不缺观看渠道，缺的是有人替你筛过一遍。于是我们确定了三件事——片源自有权、画质有标准、推荐有理由。目前站内 2.6 万条内容中，约 31% 为企业自制或联合出品，其余为正式授权的影视资源。所有内容进入片库前都会经过三级审看：技术标准、内容合规与编辑推荐，任何一项不通过就不会出现在官网首页的精选位。这也是"正版"两个字在这个平台上的具体含义。</p>
+      <h3>高清与专业如何被看见</h3>
+      <p>在高清这项指标上，平台把"能看"和"看得舒服"分开处理。分辨率只是基础，真正影响观看体验的是码率稳定性、音画同步和字幕。光头影视免费电影网给出的标准是：重点内容一律 1080P 起步，自制内容提供 4K 与 5.1 音轨；对早期影片则投入修复流程，从胶片扫描、色彩校准到降噪分轨，单部影片平均耗时 11 个工作日。专业还体现在编辑侧——每条视频下方都有明确的作者归因、数据披露和标签分类，观众能一眼看到这是谁做的、属于什么类型、其他人怎么评价。对于追求品质的观众，这类信息密度远比花哨的封面更重要。</p>
+      <h3>创作者与内容生态</h3>
+      <p>内容是平台的血肉，创作者是造血的人。光头影视把创作者体系拆成"新人训练营—签约作者—联合出品"三级通道：新人参加每月一次的比赛与挑战，优质作品会进入首页推荐位；签约作者可获得设备支持与选题指导；联合出品则由企业与作者共同投资、共同署名。过去一年，社区共收到投稿 4.7 万件，举办 26 场主题比赛，8 位新人通过原创计划完成了第一部纪录短片。我们相信内容生态不是统计口径，而是能不能让人从"看"走到"做"，再从"做"走到"以此为生"。这也是企业社会责任在影视行业最实在的落点。</p>
+      <h3>社区口碑与用户至上</h3>
+      <p>一个影视社区的气质，往往由评论区决定。平台设置了短评、长评与评分三条通道，并且允许"只打星不写字"，因为不是每个人都擅长表达。社区运营组每周复盘 500 条反馈，把高频问题整理进帮助中心；对恶意刷分与搬运内容，则采用人工复核与流量降权的方式处理。口碑不是一次营销活动的数字，它来自每一次播放是否顺畅、每一份字幕是否准确、每一条投诉是否被回应。光头影视愿意把节奏放慢，把内容做扎实，把陪伴做长，这也是"值得信赖"这个评价在站内被反复提起的原因。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 三列视频卡片 -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>专题片单<span class="accent"> · 三条观看路径</span></h2>
+        <p>按主题组织的高清片单，每组附作者与类型标签，适合在一个安静的晚上连续看完。</p>
+      </div>
+      <a class="sec-more" href="#topics">更多专题</a>
+    </div>
+    <div class="card-row">
+      <article class="v-card">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%232f3b34'/%3E%3Ccircle cx='140' cy='90' r='46' fill='%23e8c46a' opacity='.85'/%3E%3Cpath d='M0 300 L120 210 L240 260 L370 180 L500 240 L640 170 L640 360 L0 360Z' fill='%2318201b'/%3E%3Cg fill='%23cfd8c8' opacity='.75'%3E%3Crect x='90' y='250' width='8' height='46'/%3E%3Crect x='150' y='230' width='8' height='66'/%3E%3Crect x='210' y='258' width='8' height='38'/%3E%3C/g%3E%3C/svg%3E" alt="专题片单《山野慢镜头》封面：暮色山脊与金色月轮">
+        <div class="body">
+          <h3>山野慢镜头：四部关于行走的纪录片</h3>
+          <p>从海拔 3200 米的高山草甸走到城市边缘的绿道，四部纪录片用长镜头记录脚步与呼吸。适合周末午后一口气看完。</p>
+          <div class="tagline"><span>户外活动</span><span>纪录</span><span>4 部</span></div>
+          <div class="v-actions">
+            <span>共 4 集 · 高清</span>
+            <button class="act" type="button" data-like>♡ 点赞</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="v-card">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23f0e7d8'/%3E%3Crect x='60' y='70' width='230' height='230' rx='10' fill='%23d8c3a1'/%3E%3Ccircle cx='175' cy='170' r='58' fill='%23e8452c' opacity='.85'/%3E%3Crect x='330' y='90' width='250' height='20' rx='10' fill='%23443a2e'/%3E%3Crect x='330' y='132' width='200' height='14' rx='7' fill='%23443a2e' opacity='.5'/%3E%3Crect x='330' y='164' width='230' height='14' rx='7' fill='%23443a2e' opacity='.5'/%3E%3Crect x='330' y='220' width='150' height='52' rx='26' fill='%232b2b2b'/%3E%3C/svg%3E" alt="专题片单《厨房里的长镜头》封面：米色桌面与红色圆盘静物">
+        <div class="body">
+          <h3>厨房里的长镜头：家常菜与人的关系</h3>
+          <p>六位创作者各自拍一道家里的菜，不讲配方速成，只讲谁在什么时候教你切第一刀。</p>
+          <div class="tagline"><span>美食烹饪</span><span>生活方式</span><span>6 部</span></div>
+          <div class="v-actions">
+            <span>共 6 集 · 1080P</span>
+            <button class="act" type="button" data-like>♡ 点赞</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+      <article class="v-card">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23171a20'/%3E%3Cg stroke='%23e8452c' stroke-width='3' fill='none'%3E%3Crect x='70' y='70' width='180' height='110' rx='8'/%3E%3Crect x='280' y='110' width='150' height='90' rx='8'/%3E%3Crect x='460' y='70' width='110' height='150' rx='8'/%3E%3C/g%3E%3Cg fill='%23cfd8e8' opacity='.6'%3E%3Crect x='70' y='220' width='500' height='10' rx='5'/%3E%3Crect x='70' y='250' width='380' height='10' rx='5'/%3E%3Crect x='70' y='280' width='440' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E" alt="专题片单《剪辑台上的深夜》封面：深色时间线与红色轨框">
+        <div class="body">
+          <h3>剪辑台上的深夜：创作幕后全记录</h3>
+          <p>三部幕后纪录，讲脚本怎么改到第七版、配乐如何被删掉一半，以及最后一天赶工的真实状态。</p>
+          <div class="tagline"><span>创作幕后</span><span>行业观察</span><span>3 部</span></div>
+          <div class="v-actions">
+            <span>共 3 集 · 4K</span>
+            <button class="act" type="button" data-like>♡ 点赞</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 专题企划 -->
+<section id="topics" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>冬日光影季<span class="accent"> · 专题企划</span></h2>
+        <p>本次企划由光头影视自制团队与社区创作者共同完成，包含修复片单、口述影像与观众投票三条支线。</p>
+      </div>
+      <span class="mini">更新中 · 每周三上线</span>
+    </div>
+    <div class="topic-grid">
+      <article class="topic feature">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='n1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e8452c'/%3E%3Cstop offset='1' stop-color='%23451a12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='%23141414'/%3E%3Ccircle cx='500' cy='110' r='90' fill='url(%23n1)' opacity='.8'/%3E%3Cpath d='M0 300 Q160 210 320 290 T640 250 L640 360 L0 360Z' fill='%23f2efe9' opacity='.14'/%3E%3Cg fill='%23f2efe9'%3E%3Crect x='60' y='90' width='200' height='14' rx='7' opacity='.9'/%3E%3Crect x='60' y='126' width='150' height='10' rx='5' opacity='.55'/%3E%3Crect x='60' y='156' width='176' height='10' rx='5' opacity='.55'/%3E%3C/g%3E%3C/svg%3E" alt="冬日光影季重点专题海报：深黑背景与橙红放映光晕">
+        <span class="status">重点企划 · 连载中</span>
+        <h3>胶片修复计划：让 1980 年代的画面重新发光</h3>
+        <p>与三家地方影像资料馆合作，首批 36 部老片完成 4K 扫描与色彩校准，每部附修复前后对照片段。</p>
+        <ul>
+          <li>《县城影院 1989》修复前后 6 分钟对照</li>
+          <li>修复师手记：如何还原一段正确的肤色</li>
+          <li>观众投票：下一批优先修复哪 5 部</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="status">已上线</span>
+        <h3>口述影像：十二个人的放映记忆</h3>
+        <p>不谈票房与排名，只谈观众、放映员与影院之间的日常。每集 8 分钟，配文字实录。</p>
+        <ul>
+          <li>第 1 集：最后一班午夜场的售票员</li>
+          <li>第 4 集：我在乡镇放了十七年电影</li>
+          <li>第 7 集：一家人共同记住的一段台词</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="status">征集中 · 12/18 截止</span>
+        <h3>三分钟冬夜挑战赛</h3>
+        <p>面向社区创作者的单镜头短片比赛，题材不限，要求一镜到底、时长三分钟内，官方提供片头模板。</p>
+        <ul>
+          <li>报名入口已开启，需提交故事梗概</li>
+          <li>入围作品进入官网首页展映一周</li>
+          <li>评审包含创作者代表与编辑组</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 作者矩阵 -->
+<section id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>创作者名录<span class="accent"> · 小型头像列表</span></h2>
+        <p>他们持续在光头影视更新作品，覆盖纪录、剧情、生活与修复四个方向。点击查看作者档案。</p>
+      </div>
+      <a class="sec-more" href="#cta">成为创作者</a>
+    </div>
+    <div class="author-list">
+      <article class="author">
+        <div class="avatar av-1">周</div>
+        <div>
+          <h3>老周的胶片室 <span class="field">影像修复</span></h3>
+          <p>从事胶片修复十四年，擅长把褪色、划伤的素材还给观众。信奉"先还原，再谈风格"，习惯把每一次校准参数写在手记里公开。</p>
+          <div class="nums"><span>作品 46</span><span>粉丝 12.8 万</span></div>
+          <button type="button" data-author="老周的胶片室，影像修复方向，作品 46 部，粉丝 12.8 万。长期在光头影视发布修复对照与技术手记，欢迎关注其主页并参与下一批修复片单投票。">查看档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar av-2">岩</div>
+        <div>
+          <h3>阿岩的客厅 <span class="field">家居生活</span></h3>
+          <p>室内设计师转做影像，专拍"小空间里的小仪式"。喜欢用自然光和手持镜头，把客厅、阳台、走廊拍成可以呼吸的片场。</p>
+          <div class="nums"><span>作品 78</span><span>粉丝 9.6 万</span></div>
+          <button type="button" data-author="阿岩的客厅，家居生活方向，作品 78 部，粉丝 9.6 万。擅长低成本家庭放映场景搭建，作品多次进入官网精选位。">查看档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar av-3">沈</div>
+        <div>
+          <h3>沈岸拍摄笔记 <span class="field">剧情短片</span></h3>
+          <p>编剧出身，写小城里那些不太会说话的人。短片多在实景拍摄，演员以非职业为主，坚持给每位合作者署名并支付报酬。</p>
+          <div class="nums"><span>作品 31</span><span>粉丝 7.4 万</span></div>
+          <button type="button" data-author="沈岸拍摄笔记，剧情短片方向，作品 31 部，粉丝 7.4 万。代表作《午夜场测试》系列，关注素人表演与小城叙事。">查看档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar av-4">禾</div>
+        <div>
+          <h3>禾木在路上 <span class="field">户外纪录</span></h3>
+          <p>常年在山里，拍到过凌晨的云海也拍到过摔坏的镜头。作品节奏偏慢，喜欢保留环境声，认为风声比配乐更诚实。</p>
+          <div class="nums"><span>作品 52</span><span>粉丝 11.2 万</span></div>
+          <button type="button" data-author="禾木在路上，户外纪录方向，作品 52 部，粉丝 11.2 万。曾参与山野慢镜头专题，擅长长镜头与环境声采集。">查看档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar av-5">韩</div>
+        <div>
+          <h3>韩树剪辑间 <span class="field">创作幕后</span></h3>
+          <p>剪辑师，习惯在评论区公开剪辑思路与工程结构。开设"剪辑台上的深夜"系列，记录从粗剪到定稿的完整过程。</p>
+          <div class="nums"><span>作品 64</span><span>粉丝 8.9 万</span></div>
+          <button type="button" data-author="韩树剪辑间，创作幕后方向，作品 64 部，粉丝 8.9 万。持续分享剪辑工程结构与配乐删减思路，适合进阶创作者参考。">查看档案</button>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar av-6">鹿</div>
+        <div>
+          <h3>鹿野厨房 <span class="field">美食影像</span></h3>
+          <p>把家常菜拍成有连贯叙事的小片，不追求复杂技法，关注一道菜背后的家庭关系与季节。镜头大多固定，声音以锅铲为主。</p>
+          <div class="nums"><span>作品 89</span><span>粉丝 14.5 万</span></div>
+          <button type="button" data-author="鹿野厨房，美食影像方向，作品 89 部，粉丝 14.5 万。代表作《厨房里的长镜头》系列，主张以生活细节代替配方速成。">查看档案</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 用户口碑 -->
+<section id="voices" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>用户口碑<span class="accent"> · 引用摘录</span></h2>
+        <p>来自站内评论区与调研问卷的真实反馈，保留原始语气与长度差异，不做统一改写。</p>
+      </div>
+      <span class="mini">综合评分 4.8 / 5.0</span>
+    </div>
+    <div class="quote-wall">
+      <article class="quote-card">
+        <p>"修复前后的对照片段我反复看了三遍，能看到颜色一点点回到正确的位置，这种感觉很难形容。愿意见到平台把钱花在这种不显眼的地方。"</p>
+        <div class="who"><span>光影行星 · 站内用户</span><span class="rate">★★★★★</span></div>
+      </article>
+      <article class="quote-card">
+        <p>"最近在做自己的第一部短片，评论区里韩树把工程结构都贴出来了，省了我特别多时间。希望这种幕后内容再多一点。"</p>
+        <div class="who"><span>二十二号桌 · 投稿作者</span><span class="rate">★★★★★</span></div>
+      </article>
+      <article class="quote-card">
+        <p>"做饭的时候投屏看鹿野厨房，画面很安静，不会一直切镜头。家里长辈也愿意看，这点挺难得的。"</p>
+        <div class="who"><span>晚风与灶台 · 会员</span><span class="rate">★★★★☆</span></div>
+      </article>
+      <article class="quote-card">
+        <p>"建议增加按年代筛选片库的功能，找老片子有点费劲。客服回复挺快，说在排期里了。"</p>
+        <div class="who"><span>胶片收藏者 · 站内用户</span><span class="rate">★★★★☆</span></div>
+      </article>
+      <article class="quote-card">
+        <p>"投稿流程比想象中清楚，上传之后有编辑给到具体修改意见，不是模板回复。第一次入围首页那天真的很激动。"</p>
+        <div class="who"><span>小满拍片 · 新人创作者</span><span class="rate">★★★★★</span></div>
+      </article>
+      <article class="quote-card">
+        <p>"深夜看《冬夜放映员》，结尾那段放映机的光打在墙上，突然想起小时候跟我爸去看电影。谢谢还有人拍这些。"</p>
+        <div class="who"><span>旧城路口 · 会员</span><span class="rate">★★★★★</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 榜单 -->
+<section id="board">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>数据榜单<span class="accent"> · 每周更新</span></h2>
+        <p>按播放、收藏与评价三个维度统计，数据来自站内公开口径，供观众与创作者参考。</p>
+      </div>
+      <span class="mini">更新于 12 月 1 日</span>
+    </div>
+    <div class="board">
+      <div class="board-col">
+        <h3>热度榜 <span>TOP5</span></h3>
+        <ol class="rank">
+          <li><b>1</b>《冬夜放映员》纪录短片<span class="num">128.4 万</span></li>
+          <li><b>2</b>《午夜场测试》第 3 集<span class="num">96.1 万</span></li>
+          <li><b>3</b>在家搭一间 3 平米放映角<span class="num">74.5 万</span></li>
+          <li><b>4</b>老电影的色彩怎么修<span class="num">51.7 万</span></li>
+          <li><b>5</b>剧组一日：凌晨四点的布光<span class="num">43.9 万</span></li>
+        </ol>
+      </div>
+      <div class="board-col">
+        <h3>新人榜 <span>NEW</span></h3>
+        <ol class="rank">
+          <li><b>1</b>小满拍片 · 三部生活短片<span class="num">↑ 32%</span></li>
+          <li><b>2</b>弄堂里的第二台摄影机<span class="num">↑ 27%</span></li>
+          <li><b>3</b>夜班公交观察记录<span class="num">↑ 21%</span></li>
+          <li><b>4</b>三分钟冬夜挑战赛入围组<span class="num">↑ 18%</span></li>
+          <li><b>5</b>一个人的配乐练习<span class="num">↑ 14%</span></li>
+        </ol>
+      </div>
+      <div class="board-col">
+        <h3>口碑榜 <span>SCORE</span></h3>
+        <ol class="rank">
+          <li><b>1</b>山野慢镜头：四部纪录片<span class="num">4.9</span></li>
+          <li><b>2</b>厨房里的长镜头<span class="num">4.8</span></li>
+          <li><b>3</b>剪辑台上的深夜<span class="num">4.8</span></li>
+          <li><b>4</b>小城影院老板的自述<span class="num">4.7</span></li>
+          <li><b>5</b>口述影像：十二个人的放映记忆<span class="num">4.7</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 企业动态 + 合作墙 -->
+<section style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>企业动态<span class="accent"> 与合作伙伴</span></h2>
+        <p>光头影视的官方发布、产品更新与合作信息，所有公告均以官网为准。</p>
+      </div>
+    </div>
+    <div class="news-grid" style="margin-bottom:34px">
+      <article class="news">
+        <time datetime="2026-11-28">2026 / 11 / 28</time>
+        <h3>4K 修复片库扩容，新增 36 部老片</h3>
+        <p>第二批修复计划完成上线，支持分辨率与音轨切换，附修复前后对照片段。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-11-19">2026 / 11 / 19</time>
+        <h3>创作者后台改版，投稿流程缩短至四步</h3>
+        <p>新增素材预检与进度提醒，审核状态可实时查看，历史偏好设置一并迁移。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-11-06">2026 / 11 / 06</time>
+        <h3>与三家地方影像资料馆达成合作</h3>
+        <p>共同开展胶片数字化与口述影像采集，首批成果将在冬日光影季期间展映。</p>
+      </article>
+    </div>
+    <div class="partners">
+      <div class="partner">城市影像资料馆</div>
+      <div class="partner">南山放映社</div>
+      <div class="partner">影匠设备联盟</div>
+      <div class="partner">青禾纪录片工作室</div>
+      <div class="partner">旧城文化中心</div>
+      <div class="partner">光影学院计划</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>帮助中心<span class="accent"> · 常见问题</span></h2>
+        <p>关于观看、画质、版权与投稿的高频问题，点击展开查看答案。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>站内内容是否需要付费观看？</summary>
+        <p>光头影视免费电影网的大部分内容可免费观看，观看前会播放贴片告知。少量联合出品影片与抢先首映需要会员权益，具体标识会出现在详情页顶部。</p>
+      </details>
+      <details>
+        <summary>高清与 4K 有什么区别？</summary>
+        <p>高清指 1080P 及以上分辨率；4K 内容同时提供更高码率与更完整的音轨。可以在播放器中手动切换清晰度，默认跟随网络状况自动选择。</p>
+      </details>
+      <details>
+        <summary>如何确认片源是正版授权？</summary>
+        <p>每部作品详情页底部都会标注授权来源与出品方信息。企业自制与联合出品内容会同时展示版权编号，若发现异常可通过举报入口反馈。</p>
+      </details>
+      <details>
+        <summary>投稿需要满足什么条件？</summary>
+        <p>作品需为原创或持有完整授权，画质不低于 720P，时长建议 3 分钟以上。提交时需填写故事梗概与素材来源，编辑组会在五个工作日内回复。</p>
+      </details>
+      <details>
+        <summary>比赛与挑战赛如何报名？</summary>
+        <p>在专题页点击报名入口，填写创作者信息与作品计划即可。每位创作者每期可提交一件作品，入围作品将在官网首页展映并进入年度评选。</p>
+      </details>
+      <details>
+        <summary>播放卡顿怎么办？</summary>
+        <p>建议先切换清晰度或刷新页面；如果同时使用多个设备，请关闭其他占用带宽的应用。仍无法解决可通过帮助中心提交问题，附上设备与网络类型。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 投稿 CTA -->
+<section id="cta">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把你的作品放进光头影视</h2>
+        <p>无论是三分钟的日常记录，还是打磨一年的纪录长片，我们都愿意认真看完。投稿通道全年开放，通过审核的作品将获得官方推荐与创作支持。</p>
+        <p class="cta-meta">当前开放：三分钟冬夜挑战赛 · 12/18 截止报名</p>
+      </div>
+      <div>
+        <div class="hero-cta">
+          <button class="btn btn-primary" type="button" id="ctaSubmit">立即投稿</button>
+          <a class="btn btn-line" href="#authors">查看创作者名录</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>光头影视免费电影网</h4>
+        <p>光头影视官方网站，专注高清电影、剧集与原创短片。我们以正版与品质为底线，持续运营内容生态，为创作者与企业搭建值得信赖的影视社区。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#board">数据榜单</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作</h4>
+        <ul>
+          <li><a href="#authors">创作者名录</a></li>
+          <li><a href="#cta">投稿入口</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#topics">比赛报名</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#analysis">平台解析</a></li>
+          <li><a href="#topics">品牌故事</a></li>
+          <li><a href="#faq">企业动态</a></li>
+          <li><a href="#faq">联系与合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 光头影视官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容备案号：影网备 2026-0186 号 · 品质优先 · 用户至上</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div id="modalExtra"></div>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索前端反馈 */
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var pool = ['冬夜放映员','午夜场测试','山野慢镜头','厨房里的长镜头','剪辑台上的深夜','胶片修复计划','鹿野厨房','禾木在路上','三分钟冬夜挑战赛','小城影院老板的自述'];
+  function doSearch(){
+    var q = input.value.trim();
+    if(!q){
+      feedback.textContent = '请输入关键词，例如"修复""纪录片""纪录短片"或创作者昵称。';
+      feedback.classList.add('show');
+      return;
+    }
+    var hits = pool.filter(function(item){ return item.indexOf(q) !== -1; });
+    if(hits.length){
+      feedback.textContent = '找到 ' + hits.length + ' 条与“' + q + '”相关的内容：' + hits.join('、') + '。可在下方模块继续浏览。';
+    }else{
+      feedback.textContent = '暂未匹配到“' + q + '”的直接结果。可尝试更短的关键词，或前往帮助中心查看分类索引。';
+    }
+    feedback.classList.add('show');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    if(like){
+      var original = like.getAttribute('data-original');
+      if(!like.classList.contains('on')){
+        if(original === null){ like.setAttribute('data-original', like.innerHTML); }
+        like.classList.add('on');
+        like.innerHTML = '♥ 已点赞';
+        showToast('点赞成功，感谢你的支持');
+      }else{
+        like.classList.remove('on');
+        var o = like.getAttribute('data-original');
+        if(o !== null){ like.innerHTML = o; }
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var fav = e.target.closest('[data-fav]');
+    if(fav){
+      if(!fav.classList.contains('on')){
+        fav.classList.add('on');
+        fav.innerHTML = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }else{
+        fav.classList.remove('on');
+        fav.innerHTML = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+      return;
+    }
+    var copy = e.target.closest('[data-copy]');
+    if(copy){
+      var done = function(){ showToast('链接已复制，可分享给好友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(window.location.href).then(done, function(){ showToast('复制失败，请手动复制地址'); });
+      }else{
+        showToast('当前环境不支持自动复制，可手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalExtra = document.getElementById('modalExtra');
+  function openModal(title, text, extra){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalExtra.innerHTML = extra || '';
+    mask.classList.add('open');
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('[data-author]');
+    if(a){
+      openModal('创作者档案', a.getAttribute('data-author'));
+    }
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '请填写你的作品信息，编辑组会在五个工作日内回复。提交即表示同意原创与授权声明。',
+      '<textarea aria-label="作品简介" placeholder="作品标题 / 时长 / 题材 / 故事梗概"></textarea>');
+  });
+  document.getElementById('ctaSubmit').addEventListener('click', function(){
+    openModal('三分钟冬夜挑战赛报名', '报名截止时间 12 月 18 日。请在投稿说明中注明"冬夜挑战赛"，并附上故事梗概与拍摄计划。',
+      '<textarea aria-label="报名说明" placeholder="创作者昵称 / 联系方式 / 作品构思"></textarea>');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
